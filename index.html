@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Battlefield 6 Loadout Creator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Battlefield 6 Loadout Creator</h1>
+    </header>
+    <main>
+        <section id="loadout-creator">
+            <h2>Create Your Loadout</h2>
+            <form id="loadout-form">
+                <div class="form-group">
+                    <label for="primary-weapon">Primary Weapon:</label>
+                    <select id="primary-weapon" name="primary-weapon">
+                        <option value="m5a3">M5A3</option>
+                        <option value="ak-24">AK-24</option>
+                        <option value="dmr-1">DMR-1</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="secondary-weapon">Secondary Weapon:</label>
+                    <select id="secondary-weapon" name="secondary-weapon">
+                        <option value="g57">G57</option>
+                        <option value="mp28">MP28</option>
+                        <option value="magnum-44">.44 Magnum</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="gadget1">Gadget 1:</label>
+                    <select id="gadget1" name="gadget1">
+                        <option value="frag-grenade">Frag Grenade</option>
+                        <option value="smoke-grenade">Smoke Grenade</option>
+                        <option value="emp-grenade">EMP Grenade</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="gadget2">Gadget 2:</label>
+                    <select id="gadget2" name="gadget2">
+                        <option value="ammo-crate">Ammo Crate</option>
+                        <option value="medical-crate">Medical Crate</option>
+                        <option value="repair-tool">Repair Tool</option>
+                    </select>
+                </div>
+                <button type="submit">Create Loadout</button>
+            </form>
+        </section>
+        <section id="loadout-display">
+            <h2>Your Loadout</h2>
+            <div id="loadout-output">
+                <p>Your created loadout will be displayed here.</p>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
